@@ -3,5 +3,5 @@ A simple password generator. Allows you to choose the number of passwords to gen
 Written solely in Python.
 
 ## Example:
-<img src="/images/example.png" alt="Example Image" />
+<img src="./images/example.png" alt="Example Image" />
 
